@@ -1,0 +1,21 @@
+name: dform_mobile
+description: 移动端动态表单组件库：零第三方 UI 依赖，基于 dform_core 引擎，提供 DM 前缀组件、主题与弹层。
+version: 0.1.0-dev.1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dform_core:
+    path: ../dform_core
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:

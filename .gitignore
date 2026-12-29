@@ -1,0 +1,38 @@
+# Dart / Flutter
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter 例行生成
+**/generated_plugin_registrant.dart
+
+# 平台本地配置（含 SDK 路径与签名，严禁入库）
+**/android/local.properties
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/flutter_export_environment.sh
+
+# Gradle
+.gradle/
+**/android/.gradle/
+**/android/app/.cxx/
+
+# FVM
+.fvm/
+.fvmrc
+
+# 测试与临时产物
+.temp/
+coverage/
+*.log
+
+# macOS
+.DS_Store
