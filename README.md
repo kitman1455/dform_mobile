@@ -19,9 +19,7 @@
 
 ```yaml
 dependencies:
-  dform_mobile:
-    git:
-      url: https://github.com/kitman1455/dform_mobile.git
+  dform_mobile: ^0.1.0-dev.1
 ```
 
 ```dart
