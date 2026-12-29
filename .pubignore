@@ -1,0 +1,23 @@
+build/
+.dart_tool/
+.packages
+pubspec.lock
+*.log
+.DS_Store
+*.iml
+.idea/
+.vscode/
+.fvm/
+# example 源码（lib/test/pubspec/README）随包发布，pub.dev 包页展示 Examples；
+# 平台脚手架一律排除，避免 local.properties 中的本机 SDK / 签名路径外泄
+example/android/
+example/ios/
+example/.metadata
+example/pubspec.lock
+example/.dart_tool/
+example/build/
+example/*.iml
+**/local.properties
+**/*.jks
+**/*.keystore
+**/google-services.json

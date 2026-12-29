@@ -30,8 +30,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  dform_core:
-    path: ../../dform_core
+  dform_core: ^1.0.0-dev.7
   dform_mobile:
     path: ..
 

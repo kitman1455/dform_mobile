@@ -44,10 +44,11 @@ packages:
   dform_core:
     dependency: "direct main"
     description:
-      path: "../dform_core"
-      relative: true
-    source: path
-    version: "1.0.0-dev.6"
+      name: dform_core
+      sha256: eabfabd7143008881e105472742f549ea2841f15451480d89f43257128f3ec86
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.0-dev.7"
   expressions:
     dependency: transitive
     description:
